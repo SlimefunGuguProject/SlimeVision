@@ -56,7 +56,7 @@ public class Setup {
             "&e潜行右击: &7改变",
             "&7显示的颜色",
             "",
-            "&e冷却时间: &760 秒",
+            "&e冷却: &760 秒",
             "&e范围: &720"
         );
         SlimefunItemStack slimeOrb = new SlimefunItemStack(

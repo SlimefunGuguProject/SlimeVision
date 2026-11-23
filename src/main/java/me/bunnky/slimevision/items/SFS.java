@@ -49,11 +49,18 @@ public class SFS extends SimpleSlimefunItem<ItemUseHandler> {
                 Object autoSavingServiceInstance = asField.get(sf);
                 Class<?> autoSavingServiceClass = autoSavingServiceInstance.getClass();
 
-                savePlayers = autoSavingServiceClass.getDeclaredMethod("saveAllPlayers");
-                savePlayers.setAccessible(true);
+                // 新版 Slimefun（2026.x 起）删除了 saveAllBlocks；方块保存已由 BlockStorage.saveChunks() 覆盖
+                try {
+                    savePlayers = autoSavingServiceClass.getDeclaredMethod("saveAllPlayers");
+                    savePlayers.setAccessible(true);
+                } catch (NoSuchMethodException ignored) {
+                }
 
-                saveBlocks = autoSavingServiceClass.getDeclaredMethod("saveAllBlocks");
-                saveBlocks.setAccessible(true);
+                try {
+                    saveBlocks = autoSavingServiceClass.getDeclaredMethod("saveAllBlocks");
+                    saveBlocks.setAccessible(true);
+                } catch (NoSuchMethodException ignored) {
+                }
             } catch (Exception e) {
                 e.printStackTrace();
             }

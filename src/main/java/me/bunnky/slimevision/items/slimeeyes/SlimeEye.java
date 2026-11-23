@@ -133,7 +133,7 @@ public class SlimeEye extends SimpleSlimefunItem<ItemUseHandler> implements NotP
         if (activeTasks.containsKey(pUUID)) {
             return;
         }
-        p.sendMessage("§6粘液视野启用。");
+        p.sendMessage("§6粘液视野已激活。");
 
         BukkitRunnable task = new BukkitRunnable() {
             @Override
@@ -146,7 +146,7 @@ public class SlimeEye extends SimpleSlimefunItem<ItemUseHandler> implements NotP
 
         getServer().getScheduler().runTaskLater(SlimeVision.getInstance(), () -> {
             cancelHighlight(pUUID);
-            p.sendMessage("§c粘液视野禁用。");
+            p.sendMessage("§c粘液视野已结束。");
         }, 10 * 20L);
     }
 

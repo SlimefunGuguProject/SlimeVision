@@ -4,56 +4,57 @@
 
 [下载 SlimeVision](https://resources.guizhanss.com/plugin/SlimeVision)
 
-### Slime Vision is a Slimefun Addon that gives people a way to visualize their Slimefun machines and locate SF Block Storage data with ease.
+### Slime Vision 是一个粘液科技附属，让玩家可以轻松地可视化粘液科技机器，并快速定位粘液方块数据（Block Storage）。
 
-## How it works
-Slime Vision allows players to craft various types of 'Slime Eyes.' Once crafted, right-clicking with a Slime Eye will cause all Slimefun machines (excluding multi-block machines) within the eye's radius to glow. There's a small/medium crafting chain to create Slime Eyes like you would expect, and there's even a Networks specific Slime Eye that will only mark Network blocks if Networks is installed on the server. Network Slime Eyes make it much easier to differentiate between vanilla glass and Networks glass!
+## 工作原理
+Slime Vision 允许玩家合成各种类型的"粘液眼"。合成后，手持粘液眼右击，眼睛半径范围内的所有粘液科技机器（不包括多方块机器）都会发光。粘液眼有一条小/中型合成链，与你的预期一样，甚至还有一个专属 Networks 附属的粘液眼——只有在服务器安装了 Networks 的情况下才会标记网络方块。网络粘液眼让你能轻松区分原版玻璃和 Networks 的玻璃！
 
-All Slime Eyes have their own cooldowns and radii. Lower tier Slime Eyes (like the Slime Chunk) have smaller radii, but shorter cooldowns, and higher tiers have larger radii, but longer cooldowns. This incentivizes the more performance friendly Slime Eyes. All Slime Eyes activate for 10 seconds per use.
+每种粘液眼都有各自的冷却时间和半径。低级粘液眼（如粘液块）半径更小，但冷却更短；高级粘液眼半径更大，但冷却更长。这样的设计鼓励玩家使用对性能更友好的粘液眼。所有粘液眼每次使用都会激活 10 秒。
 
-Slime Vision's Particle items are mostly just used for crafting, however that's not all they are for! While holding a Particle item (mainhand, offhand, or both), players can right-click to shoot a particle beam in a short distance. These can be useful for pointing things out to someone, like a laser pointer!
+Slime Vision 的粒子物品主要用于合成，但它们的用途不止于此！手持粒子物品（主手、副手或双手），玩家可以右击发射一道短距离粒子光束。它们可以用来给别人指路，就像激光笔一样！
 
-## Important info
-Slime Eyes can be performance-intensive, so use them wisely. Originally designed for server admins to diagnose BlockStorage issues, Slime Eyes have been balanced to minimize server impact while still providing valuable functionality. Most of the heavy hitters are admin only items, like the Slime God. It is recommended that admins use these tools during maintenance or a time when performance isn't an issue.
+## 重要信息
+粘液眼可能对性能造成较大压力，因此请合理使用。粘液眼最初是为服务器管理员诊断方块数据（BlockStorage）问题而设计的，现已调整为在尽量减小服务器影响的同时保留实用的功能。大部分高负载物品仅限管理员使用，例如粘液创世神。建议管理员在维护期间或性能空闲时使用这些工具。
 
-In the event of server crashes or rollbacks, Slime Eyes can help identify blocks that were replaced with Slimefun machines, as well as find invisible machines. If you have duplicate block or slimefun related errors on load, Slime Eyes can help diagnose those as well. The plugin includes tools like the Golden Slime Fish for BlockStorage cleaning and an SFS for manual Slimefun saves. Slime God and SFS require OP privileges, but the GFS doesn't in case server owners would like to give that out to players. Admin items do not appear in the guide at all, and are only available with /sf give.
+在服务器崩溃或回档的情况下，粘液眼可以帮助识别被替换成粘液机器的方块，以及找出隐形机器。如果你的服务器在启动时出现重复方块或粘液相关的报错，粘液眼也能帮助诊断。插件还包含黄金粘液鱼（用于清理方块数据）和 SFS（手动保存粘液科技）等工具。粘液创世神和 SFS 需要管理员权限，而黄金粘液鱼不需要——服务器服主可以把黄金粘液鱼发给玩家使用。管理员专用物品完全不会出现在指南中，只能通过 /sf give 获得。
 
 https://github.com/user-attachments/assets/48a81093-061e-4fa5-9fb5-28ed3c7448dd
 
-## Tips & Tricks
-- **Efficient Machine Management:**
-  Use Slime Eyes to quickly find and check machines, ensuring everything runs smoothly.
-- **Troubleshooting Tool:**
-  Slime Eyes help locate invisible or duplicate machines after crashes or rollbacks.
-- **Network Block Differentiation:**
-  The Networks Slime Eye easily distinguishes Network blocks from regular ones.
-- **Base Raiding Tool:**
-  Slime Eyes reveal hidden Slimefun machines during raids for easy loot discovery.
-- **Optimize Space in Your Base:**
-  Spot hidden machines to efficiently reorganize your base.
-- **Server Events or Challenges:**
-  Perfect for scavenger hunts or challenges where players race to find machines.
-- **Exploring Abandoned Builds:**
-  Slime Eyes uncover hidden or forgotten machines in old builds.
-- **Spy on Competitors:**
-  Check out competitors' setups and get ideas for your own base.
-- **Trading Negotiations:**
-  Verify machines during trades to avoid scams or broken items.
-- **Claiming Territory:**
-  Ensure valuable machines are present before claiming land or scouting for raids.
-- **Machine Theft Prevention:**
-  Find hidden or unauthorized machines to prevent sabotage.
-- **Roleplay as an Inspector:**
-  Use Slime Eyes for roleplay as a machine inspector, checking setups for compliance.
-- **Anti-Griefing Tool:**
-  Admins can spot unauthorized machines during grief checks, ensuring fair play.
-## Items
-### Base:
-- Slime Chunk, Slime Glob, Slime Orb, Slime Eye
-- Inverted Versions: Slime Chunk, Slime Glob, Slime Orb, Slime Eye
-- Slime Scribe
-- Particles: Base, Top, Bottom, East, West, North, South
-### If Networks is installed:
-- (Networks versions) Slime Chunk, Slime Glob, Slime Orb, Slime Eye
-### Admin only:
-- Slime God, Golden Slime Fish, SFS, Slime Cleaner
+## 技巧与玩法
+- **高效的机器管理：**
+  用粘液眼快速查找和检查机器，确保一切顺利运行。
+- **故障排查工具：**
+  崩溃或回档后，粘液眼帮助定位隐形或重复的机器。
+- **网络方块区分：**
+  网络粘液眼可以轻松区分网络方块和普通方块。
+- **基地突袭工具：**
+  粘液眼在突袭时揭露隐藏的粘液机器，方便搜刮战利品。
+- **优化基地空间：**
+  发现隐藏的机器，高效地重新整理你的基地。
+- **服务器活动或挑战：**
+  非常适合寻宝或比拼谁先找到机器的挑战活动。
+- **探索废弃建筑：**
+  粘液眼揭示旧建筑中隐藏或被遗忘的机器。
+- **监视竞争对手：**
+  查看对手的机器配置，为自己的基地汲取灵感。
+- **交易谈判：**
+  交易时核实机器，避免被骗或买到坏掉的机器。
+- **认领领土：**
+  在认领土地或侦察突袭目标前，确认那里有有价值的机器。
+- **防止机器被盗：**
+  找出隐藏或未经授权的机器，防止被搞破坏。
+- **扮演检查员：**
+  用粘液眼扮演机器检查员，检查机器配置是否合规。
+- **反破坏工具：**
+  管理员可以在破坏检查时发现未经授权的机器，维护公平。
+
+## 物品
+### 基础：
+- 粘液块、粘液团、粘液珠、粘液眼
+- 反向版本：反向粘液块、反向粘液团、反向粘液珠、反向粘液眼
+- 粘液记录仪
+- 粒子：基础、顶部、底部、东、西、北、南
+### 安装 Networks 附属后：
+- （网络版本）网络粘液块、网络粘液团、网络粘液珠、网络粘液眼
+### 仅限管理员：
+- 粘液创世神、黄金粘液鱼、SFS、粘液清除器
